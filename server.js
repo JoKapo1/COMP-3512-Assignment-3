@@ -7,6 +7,7 @@ app.use('/static', express.static(path.join(__dirname, 'data')));
 //  Import all separate router modules
 const artistRouter = require('./scripts/artist-router.js');
 const galleriesRouter = require('./scripts/galleries-router.js');
+const paintingsRouter = require('./scripts/paintings-router.js');
 
 // Register all routes onto the SAME 'app' instance
 artistRouter.handleAllArtists(app);
