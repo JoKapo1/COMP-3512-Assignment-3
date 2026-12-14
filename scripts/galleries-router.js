@@ -1,7 +1,7 @@
 /*module will handle all the galleries route handling for our API. It will export an object 
 containing the different route handlers.*/
 
-// error messages need to be returned in JSON format 
+// error messages returned in JSON format 
 const jsonMessage = (msg) => {
     return { message: msg };
 };

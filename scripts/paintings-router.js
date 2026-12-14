@@ -1,7 +1,7 @@
 /*module will handle all the paintings route handling for our API. It will export an object 
 containing the different route handlers.*/
 
-// error messages need to be returned in JSON format 
+// error messages returned in JSON format 
 const jsonMessage = (msg) => {
     return { message: msg };
 };
@@ -37,7 +37,7 @@ const handleSingleGallery = (app) => {
         const id = req.params.id;
         //search array for id
         const match = paintings.filter(obj =>
-            String(obj.galleryID) === id);
+            String(obj.gallery.galleryID) === id);
             //return matching id
             if(match.length > 0) {
                 resp.json(match);
@@ -53,7 +53,7 @@ const handleSingleArtist = (app) => {
         const id = req.params.id;
         //search array for id
         const match = paintings.filter(obj =>
-            String(obj.artistID) === id);
+            String(obj.artist.artistID) === id);
             //return matching id
             if(match.length > 0) {
                 resp.json(match);

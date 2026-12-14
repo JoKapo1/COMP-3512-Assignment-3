@@ -4,12 +4,12 @@ const express = require("express");
 const app = express();
 app.use('/static', express.static(path.join(__dirname, 'data')));
 
-//  Import all separate router modules
+//Import all router modules
 const artistRouter = require('./scripts/artist-router.js');
 const galleriesRouter = require('./scripts/galleries-router.js');
 const paintingsRouter = require('./scripts/paintings-router.js');
 
-// Register all routes onto the SAME 'app' instance
+//Register all routes onto the same 'app' instance
 artistRouter.handleAllArtists(app);
 artistRouter.handleArtistCountry(app);
 artistRouter.handleYearCountry(app);
@@ -24,9 +24,8 @@ paintingsRouter.handleSingleArtist(app);
 paintingsRouter.handleYearOfWork(app);
 paintingsRouter.handleMatchingText(app);
 
-// (Call Partner A's painting route handlers on 'app' here too)
 
-//Start the server ONCE at the bottom
+//Start the server 
 const port = process.env.PORT || 8080;
 app.listen(port, () => {
     console.log("Server running at port = " + port);
