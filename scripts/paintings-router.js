@@ -12,7 +12,7 @@ const paintings = provider.data;
 
 // Returns JSON for all paintings 
 const handleAllPaintings = (app) => {
-    app.get('/api/painting', (req, resp) => { resp.json(paintings) });
+    app.get('/api/paintings', (req, resp) => { resp.json(paintings) });
 };
 
 // Returns JSON for the single painting whose id matches the provided id
@@ -83,7 +83,7 @@ const handleYearOfWork = (app) => {
 // (somewhere) the provided text. This search should
 // be case insensitive.
 const handleMatchingText = (app) => {
- app.get('/api/paintings/title/:text', (req, resp) => {
+ app.get('/api/painting/title/:text', (req, resp) => {
         const text = req.params.text.toLowerCase();
         const match = paintings.filter((obj) => 
             obj.title.toLowerCase().includes(text));
