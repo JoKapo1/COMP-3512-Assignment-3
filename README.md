@@ -9,7 +9,7 @@ This project is an Application Programming Interface (API) that displays art mus
 
 - **Node.js** — JavaScript runtime
 - **Express** — API routing
-- **Render.com** — Cloud hosting (https://comp-3512-assignment-3-jo.onrender.com)
+- **Render.com** — Host Server (https://comp-3512-assignment-3-jo.onrender.com)
 
 ## Project Structure
 
